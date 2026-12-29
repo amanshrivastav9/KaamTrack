@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KaamTrack</string>
+    <string name="widget_name">KaamTrack Quick Access</string>
+    <string name="widget_description">Purane aur aaj ke pending tasks dekho, +25% update karo ya seedhe done mark karo.</string>
+    <string name="widget_empty">Sab kaam poora ho gaya! Naya task jodne ke liye + Add dabao.</string>
+</resources>
